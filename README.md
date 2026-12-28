@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6B7280&height=220&section=header&text=Yash%20Toraskar&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Curious%20about%20data%2C%20building%20with%20AI.&descAlignY=58&descSize=18" width="100%" alt="Yash Toraskar" />
+  <img src="./banner.svg" width="100%" alt="Yash Toraskar. Curious about data, building with AI." />
 </p>
 
 <p align="center">
