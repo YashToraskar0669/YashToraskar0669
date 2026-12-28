@@ -1,61 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Yash Toraskar. Curious about data, building with AI.">
-<style>
-  text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
-  .left { animation: left 8s ease-out infinite; }
-  .right { animation: right 8s ease-out infinite; }
-  @keyframes left { 0% { transform: translateX(-90px); opacity: 0 } 15%,70%,80%,94% { transform: none; opacity: 1 } 75% { opacity: .4 } 100% { opacity: 0 } }
-  @keyframes right { 0% { transform: translateX(90px); opacity: 0 } 15%,70%,80%,94% { transform: none; opacity: 1 } 75% { opacity: .4 } 100% { opacity: 0 } }
-  .bubble { fill: none; stroke: #7DD3FC; stroke-width: 2; opacity: 0; animation: rise 5s ease-in infinite; }
-  @keyframes rise { 20% { opacity: .7 } 100% { transform: translateY(-190px); opacity: 0 } }
-  .wave { animation: flow 8s linear infinite; }
-  .slow { animation-duration: 12s; }
-  @keyframes flow { to { transform: translateX(-600px) } }
-  .drop { fill: #5EEAD4; opacity: 0; animation: splash 2s ease-out infinite; }
-  @keyframes splash {
-    0% { transform: translate(0,0); opacity: 0 }
-    15% { opacity: 1 }
-    50% { transform: translate(var(--x), var(--y)); opacity: .9 }
-    100% { transform: translate(calc(var(--x) * 1.8), 10px); opacity: 0 }
-  }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
-</style>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#0B1E3A"/>
-    <stop offset="1" stop-color="#12507A"/>
-  </linearGradient>
-</defs>
-<rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6B7280&height=220&section=header&text=Yash%20Toraskar&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Curious%20about%20data%2C%20building%20with%20AI.&descAlignY=58&descSize=18" width="100%" alt="Yash Toraskar" />
+</p>
 
-<g class="left">
-  <text x="600" y="100" font-size="64" font-weight="700" fill="#FFFFFF">Yash Toraskar</text>
-  <rect x="380" y="118" width="220" height="4" rx="2" fill="#5EEAD4"/>
-</g>
-<g class="right">
-  <rect x="600" y="118" width="220" height="4" rx="2" fill="#7DD3FC"/>
-  <text x="600" y="165" font-size="26" fill="#BAE6FD">Curious about data, building with AI.</text>
-</g>
+<p align="center">
+  <img src="https://img.shields.io/badge/Pillai_College_of_Engineering-FY_AI%2FDS-6B7280?style=for-the-badge" alt="College" />
+  <img src="https://img.shields.io/badge/New_Panvel-India-ADD8E6?style=for-the-badge" alt="Location" />
+</p>
 
-<circle class="bubble" cx="60" cy="270" r="6" style="animation-delay:0s"/>
-<circle class="bubble" cx="240" cy="270" r="4" style="animation-delay:1.5s"/>
-<circle class="bubble" cx="320" cy="270" r="7" style="animation-delay:3s"/>
-<circle class="bubble" cx="880" cy="270" r="5" style="animation-delay:2s"/>
-<circle class="bubble" cx="960" cy="270" r="7" style="animation-delay:0.7s"/>
-<circle class="bubble" cx="1140" cy="270" r="5" style="animation-delay:3.6s"/>
+<p align="center">
+  <a href="mailto:yashtoraskar0669@gmail.com"><img src="https://img.shields.io/badge/Email-6B7280?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<path class="wave slow" fill="#0E7490" d="M0 250 q150 -35 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V320 H0 Z"/>
-<path class="wave" fill="#5EEAD4" opacity=".75" d="M0 275 q150 30 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V320 H0 Z"/>
+## 🪐 About Me
 
-<g transform="translate(150 255)">
-  <circle class="drop" r="7" style="--x:-50px;--y:-75px"/>
-  <circle class="drop" r="5" style="--x:-18px;--y:-105px;animation-delay:.1s"/>
-  <circle class="drop" r="6" style="--x:22px;--y:-95px;animation-delay:.05s"/>
-  <circle class="drop" r="4" style="--x:52px;--y:-65px;animation-delay:.15s"/>
-</g>
-<g transform="translate(1050 255)">
-  <circle class="drop" r="4" style="--x:-52px;--y:-65px;animation-delay:1.15s"/>
-  <circle class="drop" r="6" style="--x:-22px;--y:-95px;animation-delay:1.05s"/>
-  <circle class="drop" r="5" style="--x:18px;--y:-105px;animation-delay:1.1s"/>
-  <circle class="drop" r="7" style="--x:50px;--y:-75px;animation-delay:1s"/>
-</g>
-</svg>
+- 🎓 I'm a first-year AI/DS student at Pillai College of Engineering
+- 💡 Interested in AI and machine learning, data science, app development and competitive programming
+- 🛠️ I like fixing and upgrading things
+
+## 🧰 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-ADD8E6?style=for-the-badge&logo=python&logoColor=black)
+![C](https://img.shields.io/badge/C-ADD8E6?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-ADD8E6?style=for-the-badge&logo=cplusplus&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ADD8E6?style=for-the-badge&logo=openjdk&logoColor=black)
+
+**Database**
+
+![MySQL](https://img.shields.io/badge/MySQL-ADD8E6?style=for-the-badge&logo=mysql&logoColor=black)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-ADD8E6?style=for-the-badge&logo=git&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-ADD8E6?style=for-the-badge&logo=github&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-ADD8E6?style=for-the-badge)
+![Android Studio](https://img.shields.io/badge/Android_Studio-ADD8E6?style=for-the-badge&logo=androidstudio&logoColor=black)
+
+## 🤖 Where I'm At
+
+| Area | Level | Details |
+|---|---|---|
+| Python, C, C++ | Comfortable | Programming languages I know well |
+| Java | Building | Getting close to comfortable |
+| AI and machine learning | Learning | Currently studying |
+| Competitive programming | Building | Practising |
+| Android development | Building | Working on an app |
+
+## 💜 Featured Projects
+
+### College Attendance Calculator: stay on top of 75%
+
+Students need to meet a 75% attendance requirement. This project makes daily attendance easy to calculate and manage.
+
+**Stack:** Python
+
+### Web Racing Game
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ADD8E6&height=120&section=footer" width="100%" alt="" />
